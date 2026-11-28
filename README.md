@@ -58,7 +58,7 @@ Telecommunications Engineering student at <b>Universitat Autònoma de Barcelona 
 ### 📫 Contact me
 
 <p align="left">
-  <a href="www.linkedin.com/in/david-rodríguez-martin-4177b320b">
+  <a href="https://www.linkedin.com/in/david-rodríguez-martin-4177b320b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/Daviduxi">
