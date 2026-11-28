@@ -30,11 +30,12 @@ Telecommunications Engineering student at <b>Universitat Autònoma de Barcelona 
 
 **Engineering & Working Tools in which I have Basic Knowledge**
 <p align="left">
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
   <img src="https://img.shields.io/badge/Quartus_II-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Quartus">
   <img src="https://img.shields.io/badge/Schematics_&_PCB-D9381E?style=for-the-badge&logo=kicad&logoColor=white" alt="Schematics">
   <img src="https://img.shields.io/badge/Terminal_/_CLI-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white" alt="Terminal">
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
 </p>
 
 **Game Engines**
@@ -45,7 +46,6 @@ Telecommunications Engineering student at <b>Universitat Autònoma de Barcelona 
 
 **Future Goals**
 <p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
