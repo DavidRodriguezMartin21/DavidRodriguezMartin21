@@ -1,49 +1,78 @@
-<h1 align="center"> ¡Hey! I am David Rodriguez, or Daviduxi online 😉 </h1> 
-<h3 align="center"> I enjoy learning about my hobbies such as programming and videogame development. </h3> 
-<h3 align="center"> <img src="https://timelinecovers.pro/facebook-cover/download/TV-Show-Adventure-Time-facebook-cover.jpg"> 
- 
----
-
-##  <img src="https://i.pinimg.com/564x/26/f6/32/26f6329a426d0bd53cd7dcf08f0dae37.jpg" width="45px"> About me!
-- 🤓 Current student!
-- 🔭 Native Spanish. I speak fluent English, Spanish, Catalan and a little French 
-- 🪴I'd like to learn Japanese and Portuguese
-- 🐶 Animal lover
-- ⚽ Sports player
-
-<picture> <img align="right" src="https://github.com/sebastiansanhuezao/sebastiansanhuezao/blob/main/gif.gif?raw=true" width = 400px></picture>
-<h3 align="left"> Currently learning: </h3>
-<p align="left">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/3840px-Python-logo-notext.svg.png" width="50" height="50">
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" width="50" height="50">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1280px-ISO_C%2B%2B_Logo.svg.png" width="50" height="50">
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg" width="50" height="50">
-<img src="https://companieslogo.com/img/orig/U.D-7a606e31.png?t=1720244494" width="50" height="50">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/R_logo.svg/330px-R_logo.svg.png" width="50" height "50">
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" width="50" height "50">
-
-<h3 align="left"> Future goals: </h3>
-<p align="left">
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" width="50" height="50">
-<img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" width="50" height="50">
-<img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" width="50" height="50">
-<img src="https://www.nicepng.com/png/full/321-3211558_unreal-logo-png-for-kids-unreal-engine-icon.png" width="50" height="50">
-<img src="https://cdn-icons-png.flaticon.com/256/518/518713.png" width="50" height="50">
-
+<h1 align="center">David Rodríguez Martín</h1>
+<h3 align="center">Telecommunications Engineering Student at UAB | Programming, Electronic Implementation & Systems</h3>
 
 ---
 
-<h1 align="left"> Contact me!
+### 🪴 About me
+
+<p align="justify">
+Telecommunications Engineering student at <b>Universitat Autònoma de Barcelona (UAB)</b> with a strong focus on programming, software development, and electronics. I enjoy tackling complex technical problems through structured, hands-on engineering—from software and video game development to low-level microcontroller programming and hardware description languages.
+</p>
+
+- **Education:** B.Sc. in Telecommunications Engineering — UAB (Barcelona, Spain), IB Diploma Programme
+- **Languages:** Spanish (Native), Catalan (Native), English (Fluent), French (Basic)
+
+---
+
+### 🛠️ Tech Stack & Engineering Skills
+
+<picture> <img align="right" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGR0ZHd4MWZjcGV0NTFmZDl0eDM4M2EzNWcxYngycTJvYW5yYmtmdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RfnQuPrBYOzpdh8yrh/giphy.gif" width = 400px></picture>
+
+**Core Languages & Hardware**
 <p align="left">
-<a href="https://www.instagram.com/daviid_rm21/"> <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="50" height="50">
-<a href="https://x.com/daviid_rm21"> <img src="https://static.vecteezy.com/system/resources/thumbnails/027/395/710/small_2x/twitter-brand-new-logo-3-d-with-new-x-shaped-graphic-of-the-world-s-most-popular-social-media-free-png.png" width="50" height="50">
-<a href="https://github.com/Daviduxi?tab=repositories"> <img src="https://cdn-icons-png.freepik.com/512/889/889192.png" width="50" height="50">
-<a href="https://www.youtube.com/channel/UC8ycV18euI44_RBpFSukS3Q"> <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" width="50" height="50">
-<a href="https://discordapp.com/users/708335553971486797"><img src="https://static.vecteezy.com/system/resources/previews/023/741/147/original/discord-logo-icon-social-media-icon-free-png.png" width="50" height="50">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V">
+  <img src="https://img.shields.io/badge/VHDL-543978?style=for-the-badge&logo=intel&logoColor=white" alt="VHDL">
+</p>
 
-<h3>
-- Discord username: daviduxi
-<h3>
-- Mail: daner.roma@gmail.com
+**Engineering & Working Tools in which I have Basic Knowledge**
+<p align="left">
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
+  <img src="https://img.shields.io/badge/Quartus_II-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Quartus">
+  <img src="https://img.shields.io/badge/Schematics_&_PCB-D9381E?style=for-the-badge&logo=kicad&logoColor=white" alt="Schematics">
+  <img src="https://img.shields.io/badge/Terminal_/_CLI-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white" alt="Terminal">
+</p>
 
+**Game Engines**
+<p align="left">
+  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/Unreal_Engine_(Next)-313131?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+</p>
 
+**Future Goals**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
+
+<br clear="both"/>
+
+---
+
+### 📫 Contact me
+
+<p align="left">
+  <a href="www.linkedin.com/in/david-rodríguez-martin-4177b320b">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/Daviduxi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.instagram.com/daaviid_rodriguezz_/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://x.com/daviid_rm21">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="https://www.youtube.com/@daviduxi%E3%83%83">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+</p>
+
+- **Mail:** daner.roma@gmail.com
