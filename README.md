@@ -9,7 +9,7 @@
 Telecommunications Engineering student at <b>Universitat Autònoma de Barcelona (UAB)</b> with a strong focus on programming, software development, and electronics. I enjoy tackling complex technical problems through structured, hands-on engineering—from software and video game development to low-level microcontroller programming and hardware description languages.
 </p>
 
-- **Education:** B.Sc. in Telecommunications Engineering — UAB (Barcelona, Spain), IB Diploma Programme
+- **Education:** B.Sc. in Telecommunications Engineering — UAB (Barcelona, Spain), IB Diploma Programme — Ágora Sant Cugat International School (Barcelona, Spain)
 - **Languages:** Spanish (Native), Catalan (Native), English (Fluent), French (Basic)
 
 ---
